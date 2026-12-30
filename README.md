@@ -32,13 +32,13 @@ Official knowledge portal
 
 **Portal:** https://statera-workshop.github.io/  
 **Repository source:** https://github.com/Statera-Workshop  
-**Inventory snapshot:** 2026-12-25 (KST), organization repository list  
-**Public GitHub repository records observed:** 583 technical; 585 including organization overview and portal repository.  
+**Inventory snapshot:** 2026-12-30 (KST), organization repository list  
+**Public GitHub repository records observed:** 963 technical; 965 including organization overview and portal repository.  
 **Status:** v2.1 is a review document, not an approved schema or a claim of tested models.
 
-By origin: Phase 1 115, Phase 2 64, Phase 3 127 (in progress), RL working group 13, earlier waves 264.
+Repositories are linked by technical track: https://statera-workshop.github.io/#tracks
 
-The public portal presents the 10 function codes (`M01`–`M10`), seven learning paradigms, two reserved values, the staged Registry A/B/C, the phase roadmap, and a searchable inventory of source GitHub repositories. A published GitHub repository does **not** establish model training, validated checkpoints, GitHub Release publication, functional verification, or robot integration.
+The public portal presents the 10 function codes (`M01`–`M10`), seven learning paradigms, two reserved values, the staged Registry A/B/C, the technical track directory, and a searchable inventory of source GitHub repositories. A published GitHub repository does **not** establish model training, validated checkpoints, GitHub Release publication, functional verification, or robot integration.
 
 - [STATERA Workshop Portal](https://statera-workshop.github.io/)
 - [PAI-SG Workshop Portal](https://pai-sg-workshop.github.io/)
@@ -49,3 +49,11 @@ Reference: Physical AI Model Taxonomy & Registry v2.1 (review document); the com
 This addition does not replace the existing portal navigation or professional contact links.
 
 <!-- WG03-REGISTRY-DIRECTORY:END -->
+
+<!-- WG03-SW-NODES:BEGIN -->
+## Software Nodes and Technical Tracks v1.0
+
+Portal page: https://statera-workshop.github.io/nodes/
+
+29 software nodes (19 edge, 10 RMS) for six robot types, linked to 10 functions and 40 technical tracks. This is a design definition, not a claim of integration or safety validation. Detailed node specifications and measurements are Guild material.
+<!-- WG03-SW-NODES:END -->
