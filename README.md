@@ -32,8 +32,8 @@ Official knowledge portal
 
 **Portal:** https://statera-workshop.github.io/  
 **Repository source:** https://github.com/Statera-Workshop  
-**Inventory snapshot:** 2026-12-31 (KST), organization repository list  
-**Public GitHub repository records observed:** 1078 technical; 1080 including organization overview and portal repository.  
+**Inventory snapshot:** 2027-01-01 (KST), organization repository list  
+**Public GitHub repository records observed:** 1161 technical; 1163 including organization overview and portal repository.  
 **Status:** v2.1 is a review document, not an approved schema or a claim of tested models.
 
 Repositories are linked by technical track: https://statera-workshop.github.io/#tracks
